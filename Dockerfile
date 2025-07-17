@@ -1,5 +1,5 @@
 # Use the official Ubuntu base image
-FROM ubuntu:latest
+FROM ubuntu:24.10
 
 # Set the maintainer label
 LABEL maintainer="your-email@example.com"
